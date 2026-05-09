@@ -1,0 +1,8 @@
+[
+    {"name": "Warehouse", "coords": [0, 0]},
+    {"name": "Location 1", "coords": [2, 3]},
+    {"name": "Location 2", "coords": [5, 2]},
+    {"name": "Location 3", "coords": [6, 6]},
+    {"name": "Location 4", "coords": [8, 3]},
+    {"name": "Location 5", "coords": [1, 5]}
+]
